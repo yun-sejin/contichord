@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="콘티코드(ContiChord) 개인정보처리방침 — 완전 무료, 광고 없음, 결제 없음, 서버 전송 없음. 모든 데이터는 사용자 기기(브라우저 저장소)에만 저장됩니다.">
+<meta name="theme-color" content="#1e1610">
+<title>콘티코드 개인정보처리방침 · ContiChord Privacy Policy</title>
+<!--
+  사용 방법
+  1. 아래 문의처와 하단의 이메일 자리표시자를 실제 문의 이메일로 바꿔 주세요. (문의처 목록 + 하단 mailto 링크)
+  2. 이 파일을 앱과 같은 폴더에 두면 공개 주소의 /privacy-policy.html 로 열립니다.
+  3. 외부 폰트·스크립트·이미지 없음 (단일 파일, 오프라인에서도 그대로 보임)
+-->
+<style>
+  :root{
+    --bg:#f6efe1; --paper:#fffaf0; --ink:#241810; --ink-2:#4a3526; --muted:#6f5844;
+    --line:#d9c7a6; --brass:#9b5615; --brass-soft:#f1dcb8; --walnut:#1c120d;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#170f0a; --paper:#211510; --ink:#f5ead7; --ink-2:#d8c6ad; --muted:#b6a088;
+           --line:#4a3425; --brass:#f3be72; --brass-soft:#3a2619; --walnut:#120b07; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+  .wrap{max-width:820px;margin:0 auto;padding:28px 18px 64px}
+  header.hero{background:linear-gradient(160deg,#2b1a10 0%,#1c120d 55%,#140c08 100%);color:#f5ead7;
+    border:1px solid #4a3425;border-radius:20px;padding:28px 24px 24px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;right:-90px;top:-110px;width:320px;height:320px;border-radius:50%;
+    border:2px solid rgba(243,190,114,.18);box-shadow:0 0 0 24px rgba(243,190,114,.05)}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#2a1705;
+    background:linear-gradient(180deg,#f6c983,#e4a84f);border-radius:999px;padding:4px 12px;letter-spacing:.02em}
+  h1{margin:14px 0 6px;font-size:28px;line-height:1.3;letter-spacing:-.02em;font-weight:800}
+  .hero p{margin:0;color:#cdb99f;font-size:14.5px}
+  .hero .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:#b6a088}
+  .hero .meta b{color:#f3be72;font-weight:700}
+  .back-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:#f3be72;font-size:13.5px;
+    font-weight:700;text-decoration:none;border-bottom:1px solid rgba(243,190,114,.5)}
+  nav.summary{margin:18px 0 0;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+  nav.summary h2{font-size:15px;margin:0 0 8px;color:var(--brass);letter-spacing:.01em}
+  nav.summary ol{margin:0;padding-left:20px;columns:2;column-gap:26px;font-size:14.5px;color:var(--ink-2)}
+  nav.summary a{color:inherit;text-decoration:none;border-bottom:1px dashed var(--line)}
+  article{background:var(--paper);border:1px solid var(--line);border-radius:18px;margin-top:16px;padding:8px 24px 20px}
+  section{padding:16px 0;border-bottom:1px solid var(--line)}
+  section:last-child{border-bottom:0;padding-bottom:4px}
+  h2{font-size:19px;line-height:1.4;letter-spacing:-.01em;margin:6px 0 8px;font-weight:800}
+  h2 .n{color:var(--brass);margin-right:6px;font-variant-numeric:tabular-nums}
+  p{margin:0 0 10px;color:var(--ink-2)}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 10px;padding-left:20px;color:var(--ink-2)}
+  li{margin:3px 0}
+  strong{color:var(--ink)}
+  .key{display:inline-block;background:var(--brass-soft);color:var(--brass);border-radius:8px;padding:1px 8px;font-weight:700;font-size:14.5px}
+  table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;color:var(--ink-2)}
+  th{background:var(--brass-soft);color:var(--ink);font-weight:700;white-space:nowrap}
+  .callout{margin:10px 0 0;padding:14px 16px;border-radius:14px;border:1.5px solid var(--brass);background:var(--brass-soft);color:var(--ink)}
+  .callout b{color:var(--brass)}
+  code{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:14px;background:var(--brass-soft);border-radius:6px;padding:1px 6px}
+  footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+  footer .mail{color:var(--brass);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+  .en{margin-top:6px;font-size:12.5px;color:var(--muted)}
+  @media (max-width:560px){
+    nav.summary ol{columns:1}
+    article{padding:4px 16px 14px}
+    header.hero{padding:22px 18px 20px}
+    h1{font-size:24px}
+    table{font-size:13.5px}
+    th{white-space:normal}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    header.hero,article,nav.summary{border-color:#bbb;background:#fff;color:#111}
+    header.hero::after{display:none}
+    .hero p,.hero .meta,.hero .meta b,.badge,.back-link{color:#111;background:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">콘티코드 · ContiChord</span>
+    <h1>개인정보처리방침</h1>
+    <p>기기 안에서만 동작하는 기타 콘티·코드 웹앱, 콘티코드가 사용자의 정보를 어떻게 다루는지 안내합니다.</p>
+    <div class="meta">
+      <span><b>앱 이름</b> 콘티코드 (ContiChord)</span>
+      <span><b>형태</b> 웹앱(PWA) · 홈 화면에 추가 설치</span>
+      <span><b>요금</b> 완전 무료 · 광고 없음 · 결제 없음</span>
+      <span><b>시행일</b> 2026년 12월 26일</span>
+    </div>
+    <a class="back-link" href="index.html">← 콘티코드 열기</a>
+  </header>
+
+  <nav class="summary" aria-label="목차">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#s1">개요</a></li>
+      <li><a href="#s2">수집하지 않는 개인정보</a></li>
+      <li><a href="#s3">기기에만 저장되는 정보</a></li>
+      <li><a href="#s4">오프라인 캐시와 서비스 워커</a></li>
+      <li><a href="#s5">데이터 전송과 제3자 제공</a></li>
+      <li><a href="#s6">보관 기간과 삭제 방법</a></li>
+      <li><a href="#s7">기능과 권한 안내</a></li>
+      <li><a href="#s8">아동의 개인정보</a></li>
+      <li><a href="#s9">방침의 변경</a></li>
+      <li><a href="#s10">문의처</a></li>
+    </ol>
+  </nav>
+
+  <article>
+
+    <section id="s1">
+      <h2><span class="n">1.</span>개요</h2>
+      <p>이 개인정보처리방침은 기타 콘티·코드 도구 <strong>“콘티코드”(ContiChord)</strong>(이하 “앱”)가 사용자의 정보를 어떻게 다루는지 설명합니다. 앱은 웹 브라우저에서 열리는 웹앱(PWA)으로, 홈 화면에 추가해 일반 앱처럼 사용할 수 있습니다.</p>
+      <div class="callout"><b>한 줄 요약 —</b> 앱은 개인정보를 수집하지 않습니다. 서버와 통신하지 않으며, 사용자가 입력하거나 선택한 모든 내용은 <b>사용자 기기(브라우저 저장소)에만</b> 저장됩니다. 광고·결제·로그인·계정이 없습니다.</div>
+    </section>
+
+    <section id="s2">
+      <h2><span class="n">2.</span>수집하지 않는 개인정보</h2>
+      <p>앱은 다음을 포함하여 <strong>어떠한 개인정보도 수집하지 않습니다.</strong></p>
+      <ul>
+        <li>이름, 이메일, 전화번호, 주소 등 개인을 식별할 수 있는 정보</li>
+        <li>계정 정보 — 앱에는 회원가입과 로그인이 없습니다.</li>
+        <li>위치 정보, 연락처, 통화·문자 기록, 사진 보관함 전체, 마이크·카메라</li>
+        <li>기기 식별자(광고 ID 포함), 앱 사용 기록, 분석·통계 데이터</li>
+      </ul>
+      <p>앱은 제3자의 광고·분석·추적 서비스와 연결되어 있지 않습니다. 결제나 인앱 구매 기능도 없습니다.</p>
+    </section>
+
+    <section id="s3">
+      <h2><span class="n">3.</span>기기에만 저장되는 정보</h2>
+      <p>사용자가 앱 안에서 직접 입력하거나 선택한 내용은 <strong>오직 사용자 기기의 브라우저 저장소(localStorage · IndexedDB)</strong>에만 저장됩니다. 개발자나 다른 사람이 열람할 수 있는 곳으로 전송되지 않습니다.</p>
+      <table>
+        <thead><tr><th>항목</th><th>내용</th><th>저장 위치</th></tr></thead>
+        <tbody>
+          <tr><td>곡·주차 정보</td><td>곡명, 아티스트/메모, 키, 카포, 박자, BPM, 코드 목록, 스트로크 패턴, 송폼, 합주 팁, 주차 메모</td><td>기기 내 브라우저 저장소(localStorage)</td></tr>
+          <tr><td>연습 기록</td><td>곡별 연습 완료 체크, 진행률</td><td>기기 내 브라우저 저장소(localStorage)</td></tr>
+          <tr><td>설정</td><td>화면 테마(다크/라이트), 홈 화면 안내 배너 닫기 여부</td><td>기기 내 브라우저 저장소(localStorage)</td></tr>
+          <tr><td>악보 사진</td><td>사용자가 직접 선택한 사진(최대 폭 1600px로 압축 저장)</td><td>기기 내 브라우저 저장소(IndexedDB, 저장 공간이 부족하면 압축해 localStorage)</td></tr>
+          <tr><td>백업 파일</td><td>사용자가 “내보내기”를 선택한 경우에만</td><td>사용자가 직접 고른 기기 위치/폴더</td></tr>
+        </tbody>
+      </table>
+      <p>악보 사진은 <strong>사용자가 사진 추가를 직접 선택한 경우에만</strong> 불러오며, 사용자가 고른 사진 한 장만 저장됩니다. 사진 보관함 전체를 읽거나 다른 사진을 가져오지 않습니다.</p>
+    </section>
+
+    <section id="s4">
+      <h2><span class="n">4.</span>오프라인 캐시와 서비스 워커</h2>
+      <p>앱은 인터넷이 없는 곳에서도 열리도록, 브라우저의 <strong>서비스 워커(Service Worker)</strong>로 앱 자체 파일(HTML·CSS·JavaScript·폰트·아이콘)만 사용자 기기에 캐시해 둡니다.</p>
+      <ul>
+        <li>캐시에 저장되는 것은 앱을 실행하는 데 필요한 정적 파일뿐입니다.</li>
+        <li>사용자가 입력한 곡·주차·메모·악보 사진은 캐시에 담기지 않습니다.</li>
+        <li>캐시는 앱을 업데이트할 때 새 버전으로 바뀌고, 예전 캐시는 자동으로 지워집니다.</li>
+      </ul>
+    </section>
+
+    <section id="s5">
+      <h2><span class="n">5.</span>데이터 전송과 제3자 제공</h2>
+      <p>앱은 <strong>서버가 없는 오프라인 앱</strong>입니다.</p>
+      <ul>
+        <li>위 3항의 정보를 외부 서버로 전송하지 않습니다.</li>
+        <li>수집한 정보가 없으므로 제3자에게 제공·판매·공유하는 데이터가 없습니다.</li>
+        <li>앱에는 광고·분석·추적 목적의 외부 서비스 연결이 없습니다.</li>
+      </ul>
+      <p>따라서 국외로 이전되는 개인정보도 없습니다.</p>
+    </section>
+
+    <section id="s6">
+      <h2><span class="n">6.</span>보관 기간과 삭제 방법</h2>
+      <p>모든 정보는 사용자 기기에만 있으므로, 아래 방법으로 <strong>사용자가 언제든 바로 삭제</strong>할 수 있습니다.</p>
+      <ul>
+        <li>앱 안에서 곡·주차·악보 사진을 각각 삭제</li>
+        <li>홈 화면에 추가한 아이콘을 삭제(홈 화면에서 길게 눌러 제거)</li>
+        <li>브라우저 설정 → 사이트 데이터(저장용량) → 이 사이트의 데이터 삭제</li>
+      </ul>
+      <p>별도의 계정이 없으므로 개발자가 보관하는 사용자 데이터는 존재하지 않습니다. 기기를 바꾸거나 브라우저 저장소를 비우면 데이터는 함께 사라지며, 다른 기기로 자동 이전되지 않습니다. 필요하면 앱의 “백업 내보내기”로 사용자가 직접 보관할 수 있고, 내보낸 백업 파일은 사용자가 고른 위치에 남아 있으므로 사용자가 직접 삭제하면 됩니다.</p>
+    </section>
+
+    <section id="s7">
+      <h2><span class="n">7.</span>기능과 권한 안내</h2>
+      <p>앱은 위치, 연락처, 카메라, 마이크, 문자 등 민감한 권한을 요청하지 않습니다.</p>
+      <ul>
+        <li>악보 사진을 추가할 때만 기기의 <strong>시스템 파일 선택기</strong>가 열리며, 사용자가 고른 파일 한 개만 앱으로 전달됩니다.</li>
+        <li>메트로놈 소리는 기기 안에서 실시간으로 만들며, 어떤 소리도 녹음하거나 저장·전송하지 않습니다.</li>
+        <li>A4 출력/PDF 저장은 브라우저의 인쇄 기능을 이용하며, 사용자가 선택한 대상(프린터 또는 PDF 저장)으로만 보내집니다.</li>
+        <li>홈 화면 추가 여부는 사용자가 브라우저 메뉴에서 직접 선택합니다.</li>
+      </ul>
+    </section>
+
+    <section id="s8">
+      <h2><span class="n">8.</span>아동의 개인정보</h2>
+      <p>앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다. 앱은 어떤 개인정보도 수집하지 않으므로 모든 연령의 사용자가 안심하고 사용할 수 있습니다.</p>
+    </section>
+
+    <section id="s9">
+      <h2><span class="n">9.</span>방침의 변경</h2>
+      <p>기능이 추가되거나 관련 법령·정책이 바뀌어 이 방침의 내용을 변경할 때에는 이 페이지에 <strong>변경 내용과 시행일</strong>을 미리 게시합니다. 개인정보 수집이 새로 생기는 변경이 있다면 앱 업데이트 전에 이 페이지에서 먼저 안내합니다.</p>
+    </section>
+
+    <section id="s10">
+      <h2><span class="n">10.</span>문의처</h2>
+      <p>이 개인정보처리방침이나 앱의 데이터 처리에 대해 궁금한 점이 있으면 아래 이메일로 문의해 주세요.</p>
+      <ul>
+        <li><strong>개발자(제공자)</strong>: 콘티코드 (ContiChord)</li>
+        <li><strong>문의 이메일</strong>: <span class="key">YOUR_EMAIL_HERE</span></li>
+      </ul>
+    </section>
+
+  </article>
+
+  <footer>
+    <div>시행일 2026년 12월 26일 · 최종 수정일 2026년 12월 26일</div>
+    <div><a class="mail" href="mailto:YOUR_EMAIL_HERE">YOUR_EMAIL_HERE</a></div>
+    <div class="en">ContiChord — a free, ad-free offline web app (PWA). No personal data is collected or transmitted; all data stays in your device's browser storage.</div>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#1e1610">
+<meta name="description" content="콘티코드 · 주차별 콘티, 카포 변환, 어려운 코드 안내, 스트로크 박자표, 메트로놈, 내 악보 사진까지 — 기타 연주자를 위한 연습 도구">
+<title>콘티코드 · ContiChord</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="콘티코드">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div class="chrome">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#3a2416" stroke="#e4a84f" stroke-width="1.4"/>
+          <path d="M24 10.5c6.2 0 11 4.5 11 10.2 0 6.8-6.9 13.6-11 16.8-4.1-3.2-11-10-11-16.8 0-5.7 4.8-10.2 11-10.2z" fill="#e4a84f" fill-opacity=".16" stroke="#f3be72" stroke-width="1.6"/>
+          <path d="M17.5 21.6h13M17.5 25h13M17.5 28.4h13" stroke="#e4a84f" stroke-width="1.1" stroke-linecap="round" opacity=".85"/>
+          <circle cx="24" cy="15.9" r="1.5" fill="#f3be72"/>
+        </svg>
+        <div class="brand-text">
+          <h1>콘티코드</h1>
+          <div class="tag">주차 콘티 · 카포 변환 · 코드 사전</div>
+        </div>
+      </div>
+      <button type="button" class="theme-btn" id="themeBtn" aria-label="라이트 모드로 바꾸기"></button>
+    </header>
+    <nav class="tabs" role="tablist" aria-label="콘티코드 구역">
+      <button type="button" role="tab" data-tab="weeks" aria-selected="true">주차 콘티</button>
+      <button type="button" role="tab" data-tab="songs" aria-selected="false">곡 라이브러리</button>
+      <button type="button" role="tab" data-tab="chords" aria-selected="false">코드 사전 (59)</button>
+    </nav>
+    <div class="install-banner" id="installBanner" role="region" aria-label="홈 화면에 추가 안내" hidden>
+      <div class="ib-row">
+        <svg class="ib-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 7v8m0 0l-3-3m3 3l3-3"/></svg>
+        <p class="ib-text"><b>홈 화면에 추가</b>하면 앱처럼 열려요 · 오프라인 OK</p>
+        <button type="button" class="ib-btn" id="installBtn">추가 방법</button>
+        <button type="button" class="ib-close" id="installClose" aria-label="홈 화면에 추가 안내 닫기">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="ib-help" id="installHelp" hidden>
+        <p><b>안드로이드 크롬</b> 오른쪽 위 ⋮ 메뉴 → <b>홈 화면에 추가</b>(또는 앱 설치)</p>
+        <p><b>아이폰 사파리</b> 아래 공유 버튼 → <b>홈 화면에 추가</b></p>
+        <p><b>PC 크롬·엣지</b> 주소창 오른쪽의 설치 아이콘 클릭</p>
+      </div>
+    </div>
+  </div>
+  <main id="main" class="main" tabindex="-1"></main>
+</div>
+
+<footer class="pwa-foot">
+  <span>콘티코드 · 완전 무료 · 광고 없음 · 결제 없음 · 서버 전송 없음</span>
+  <a href="privacy-policy.html">개인정보처리방침</a>
+</footer>
+
+<div class="print-root" id="printSong" aria-hidden="true"></div>
+<div class="print-root" id="printWeek" aria-hidden="true"></div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-modal-close></div>
+  <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <button type="button" class="icon-btn" data-modal-close aria-label="닫기">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-foot" id="modalFoot" hidden></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="악보 확대 보기">
+  <div class="lb-top">
+    <div class="lb-title" id="lbTitle"></div>
+    <button type="button" class="lb-btn" id="lbClose" aria-label="확대 보기 닫기">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="lb-view" id="lbView"><img class="lb-img" id="lbImg" alt="" draggable="false"></div>
+  <div class="lb-tip">두 손가락으로 벌려 확대 · 끌어서 이동 · 두 번 탭하면 1배↔2배</div>
+  <div class="lb-bottom">
+    <button type="button" class="lb-btn" id="lbOut" aria-label="축소">−</button>
+    <span class="lb-pct" id="lbPct">100%</span>
+    <button type="button" class="lb-btn" id="lbIn" aria-label="확대">+</button>
+    <button type="button" class="lb-btn lb-reset" id="lbReset" aria-label="원래 크기로">1:1</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<input type="file" id="sheetFile" accept="image/*" hidden>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+
+<script src="js/chords.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script>
+/* ---------- PWA: Service Worker 등록 · 홈 화면에 추가 안내 배너 ---------- */
+(function(){
+  var SW_URL = 'sw.js';
+  var DISMISS_KEY = 'contichord_install_banner_dismissed';
+  var deferredPrompt = null;
+
+  /* 1) Service Worker 등록 (오프라인 캐시) */
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register(SW_URL, { scope: './' }).catch(function(){ /* 파일로 직접 열었을 때 등 */ });
+    });
+  }
+
+  /* 2) 홈 화면에 추가 안내 배너 */
+  function isStandalone(){
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  }
+  function dismissed(){
+    try{ return localStorage.getItem(DISMISS_KEY) === '1'; }catch(e){ return false; }
+  }
+  function setBannerVisible(show){
+    var el = document.getElementById('installBanner');
+    if(el) el.hidden = !show;
+  }
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    deferredPrompt = e;
+    var btn = document.getElementById('installBtn');
+    if(btn) btn.textContent = '지금 추가';
+  });
+  window.addEventListener('appinstalled', function(){
+    try{ localStorage.setItem(DISMISS_KEY, '1'); }catch(e){}
+    setBannerVisible(false);
+  });
+  function initInstallBanner(){
+    if(isStandalone() || dismissed()){ setBannerVisible(false); return; }
+    setBannerVisible(true);
+    var btn = document.getElementById('installBtn');
+    var help = document.getElementById('installHelp');
+    var close = document.getElementById('installClose');
+    if(btn){
+      btn.addEventListener('click', function(){
+        if(deferredPrompt && deferredPrompt.prompt){
+          deferredPrompt.prompt();
+          deferredPrompt = null;
+          btn.textContent = '추가 방법';
+          return;
+        }
+        if(help) help.hidden = !help.hidden;
+      });
+    }
+    if(close){
+      close.addEventListener('click', function(){
+        try{ localStorage.setItem(DISMISS_KEY, '1'); }catch(e){}
+        setBannerVisible(false);
+      });
+    }
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initInstallBanner);
+  else initInstallBanner();
+})();
+</script>
+</body>
+</html>

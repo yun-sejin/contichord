@@ -17,7 +17,7 @@ apps/conti-chord-pwa/
 │   ├── icon-192.png         # 192×192
 │   ├── icon-512.png         # 512×512
 │   └── apple-touch-icon-180.png
-├── privacy-policy.html      # 개인정보처리방침 (단일 한국어 페이지 · YOUR_EMAIL_HERE 자리표시자)
+├── privacy-policy.html      # 개인정보처리방침 (단일 한국어 페이지 · 문의는 GitHub Issues 안내)
 ├── .nojekyll                # GitHub Pages(Jekyll) 처리 건너뛰기 (빈 파일)
 ├── css/style.css            # 월넛·황동 다크 기본 + 크림 악보 라이트 테마, A4 @media print, PWA 배너 스타일
 ├── js/chords.js             # 코드 운지표 128종 · 코드 사전 59개 · 카포 변환 · 어려운 코드 · 스트로크 파싱
@@ -75,7 +75,7 @@ python3 -m http.server 8000
 
 ## 개인정보처리방침
 
-- `privacy-policy.html` 한 장으로 제공합니다. 공개 전에 파일 안의 `YOUR_EMAIL_HERE`(2곳: 문의처 · 하단 mailto)를 실제 문의 이메일로 바꿔 주세요.
+- `privacy-policy.html` 한 장으로 제공합니다. 문의처는 개인 이메일을 노출하지 않고 GitHub 저장소 Issues(`https://github.com/yun-sejin/contichord/issues`)로 안내합니다.
 - 라이브 주소: `https://yun-sejin.github.io/contichord/privacy-policy.html`
 
 ## GitHub Pages 배포 메모

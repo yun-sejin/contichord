@@ -82,6 +82,8 @@ python3 -m http.server 8000
 
 이 폴더의 내용을 공개 저장소(`yun-sejin/contichord`)의 **루트**에 올리고 Settings → Pages → Deploy from a branch(`main` / `/`)로 설정하면 됩니다. `.nojekyll`이 있어 밑줄로 시작하는 파일도 그대로 서빙됩니다.
 
+- 현재 Pages는 `gh-pages` 브랜치(`/` 루트)에서 빌드됩니다. 내용을 바꿀 때는 `main`과 `gh-pages`를 같은 커밋으로 함께 푸시하세요: `git push origin main main:gh-pages` (Settings → Pages에서 소스를 `main`으로 바꾸면 `main` 푸시만으로 배포됩니다).
+
 ## 검증
 
 - `scratch/contichord_pwa_test.py` — Playwright 검증 스크립트 (manifest·sw·아이콘 로딩 오류 0건, 콘솔 오류 0건, 곡 추가·카포 변환·사진 업로드(IndexedDB 및 localStorage 폴백), 오프라인 재열기, 설치 배너 닫기, 금지어 0건)
